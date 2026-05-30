@@ -30,3 +30,7 @@
 
 &#x20;  curl -X POST http://127.0.0.1:3000/ask -H "Content-Type: application/json" -d '{"prompt":"你好"}'
 
+##运行截图
+
+![服务启动](startup.png)
+![测试接口](test.png)
